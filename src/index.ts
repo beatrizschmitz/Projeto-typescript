@@ -39,3 +39,60 @@ function somar2(a: number, b: number) {
 }
 
 somar2(2, 10) // Sem erro, pois os argumentos são do tipo 'number'.
+
+/////////////////////////////////////////////////////////////
+// AULA 4
+
+const nome: string = "Beatriz";
+const idade3: any = 22; // Usando 'any' para permitir qualquer tipo de valor.
+
+function somar3(a: number, b: number) {
+    return a + b;
+}
+
+somar3(2, 10) // Sem erro, pois os argumentos são do tipo 'number'.
+
+console.log(nome);
+
+const beatriz = "";
+console.log(beatriz);
+
+////////////////////////////////////////////////////////
+// AULA 5
+
+interface IUsuario {
+    nome: string;   
+    email: string;
+    telefone: string;
+}
+
+let usuario: IUsuario = {
+    nome: "John Doe",
+    email: "john.doe@example.com",
+    telefone: "123-456-7890"
+};
+
+usuario.nome = "Jane Doe"; // Sem erro, pois 'nome' é do tipo 'string'.
+
+function mostrarNomeDoUsuario(nome: string) {
+    console.log(nome);
+}
+
+//////////////////////////////////////////////////////
+// AULA 6
+
+const nome2: string = "Beatriz";
+
+type Usuario = {
+    id: string;
+    nome: string;
+};
+
+enum Status {
+    Ativo,
+    Cancelado,
+}
+
+function pegarNome(nome: string) {
+    console.log(nome);
+}

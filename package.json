@@ -1,5 +1,28 @@
 {
   "devDependencies": {
+    "@types/node": "^25.5.2",
     "typescript": "^6.0.2"
-  }
+  },
+  "name": "projeto-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^7.18.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beatrizschmitz/Projeto-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/beatrizschmitz/Projeto-typescript/issues"
+  },
+  "homepage": "https://github.com/beatrizschmitz/Projeto-typescript#readme"
 }
